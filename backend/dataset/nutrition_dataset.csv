@@ -1,0 +1,61 @@
+Food_Name,Serving_Size,Meal_Type,Calories,Protein,Carbs,Fat,Food_Type
+Oats,1 bowl,Breakfast,150,5,27,3,Veg
+Banana,1 medium,Breakfast,90,1,23,0,Veg
+Milk,1 glass,Breakfast,120,8,12,5,Veg
+Poha,1 plate,Breakfast,180,4,32,4,Veg
+Upma,1 plate,Breakfast,200,5,35,5,Veg
+Idli,2 pieces,Breakfast,120,4,24,1,Veg
+Dosa,1 piece,Breakfast,180,5,30,5,Veg
+Paratha,1 piece,Breakfast,250,6,35,10,Veg
+Bread Butter,2 slices,Breakfast,220,5,28,10,Veg
+Cornflakes,1 bowl,Breakfast,140,4,30,1,Veg
+Fruit Salad,1 bowl,Breakfast,100,2,25,0,Veg
+Peanut Butter Toast,2 slices,Breakfast,280,10,22,15,Veg
+Eggs,2 eggs,Breakfast,140,12,1,10,NonVeg
+Omelette,1 serving,Breakfast,180,14,2,12,NonVeg
+Chicken Sandwich,1 sandwich,Breakfast,250,18,20,8,NonVeg
+Rice,1 cup,Lunch,200,4,45,1,Veg
+Dal,1 bowl,Lunch,180,10,25,3,Veg
+Paneer Curry,1 bowl,Lunch,280,18,12,18,Veg
+Chapati,2 pieces,Lunch,120,4,22,2,Veg
+Rajma,1 bowl,Lunch,220,12,30,5,Veg
+Chole,1 bowl,Lunch,250,11,35,6,Veg
+Vegetable Pulao,1 plate,Lunch,260,6,45,5,Veg
+Curd Rice,1 bowl,Lunch,240,7,40,5,Veg
+Veg Biryani,1 plate,Lunch,320,8,55,8,Veg
+Mixed Veg Curry,1 bowl,Lunch,180,5,20,7,Veg
+Chicken Curry,1 bowl,Lunch,320,28,8,20,NonVeg
+Grilled Chicken,1 serving,Lunch,300,35,0,10,NonVeg
+Fish Curry,1 bowl,Lunch,290,25,5,18,NonVeg
+Chicken Biryani,1 plate,Lunch,420,25,50,15,NonVeg
+Boiled Chicken,1 serving,Lunch,260,40,0,5,NonVeg
+Salad,1 bowl,Dinner,80,3,10,2,Veg
+Vegetable Soup,1 bowl,Dinner,100,4,12,2,Veg
+Paneer Tikka,1 serving,Dinner,250,20,8,15,Veg
+Khichdi,1 bowl,Dinner,220,8,35,5,Veg
+Roti,2 pieces,Dinner,120,4,22,2,Veg
+Palak Paneer,1 bowl,Dinner,260,18,10,16,Veg
+Vegetable Stew,1 bowl,Dinner,180,6,18,6,Veg
+Mushroom Curry,1 bowl,Dinner,200,8,15,8,Veg
+Tofu Stir Fry,1 serving,Dinner,220,18,12,9,Veg
+Veg Noodles,1 plate,Dinner,300,8,50,7,Veg
+Chicken Breast,1 serving,Dinner,280,40,0,6,NonVeg
+Fish Fry,1 serving,Dinner,320,30,5,18,NonVeg
+Chicken Soup,1 bowl,Dinner,180,20,5,5,NonVeg
+Grilled Fish,1 serving,Dinner,260,32,0,8,NonVeg
+Egg Curry,1 bowl,Dinner,240,16,8,14,NonVeg
+Apple,1 medium,Snack,80,0,22,0,Veg
+Orange,1 medium,Snack,70,1,18,0,Veg
+Almonds,30 g,Snack,170,6,6,15,Veg
+Peanuts,30 g,Snack,160,7,5,14,Veg
+Walnuts,30 g,Snack,180,4,4,18,Veg
+Protein Bar,1 bar,Snack,220,20,18,8,Veg
+Yogurt,1 cup,Snack,120,8,10,4,Veg
+Dates,5 pieces,Snack,140,1,36,0,Veg
+Roasted Chana,1 bowl,Snack,130,7,20,2,Veg
+Fruit Smoothie,1 glass,Snack,180,5,35,2,Veg
+Boiled Eggs,2 eggs,Snack,140,12,1,10,NonVeg
+Tuna Sandwich,1 sandwich,Snack,240,18,20,8,NonVeg
+Chicken Roll,1 roll,Snack,280,20,22,10,NonVeg
+Fish Cutlet,2 pieces,Snack,220,15,18,10,NonVeg
+Chicken Nuggets,6 pieces,Snack,300,18,20,15,NonVeg

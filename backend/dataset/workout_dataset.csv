@@ -1,0 +1,61 @@
+Workout_Name,Goal,Category,Duration_Minutes,Sets,Reps,Difficulty
+Brisk Walking,Lose,Cardio,30,,,Beginner
+Jogging,Lose,Cardio,40,,,Intermediate
+Cycling,Lose,Cardio,45,,,Beginner
+Jump Rope,Lose,Cardio,20,,,Advanced
+Running,Lose,Cardio,45,,,Intermediate
+HIIT Workout,Lose,Cardio,25,,,Advanced
+Mountain Climbers,Lose,Cardio,20,,,Intermediate
+Burpees,Lose,Cardio,15,,,Advanced
+Stair Climbing,Lose,Cardio,30,,,Intermediate
+Rowing,Lose,Cardio,35,,,Intermediate
+Elliptical Training,Lose,Cardio,40,,,Beginner
+Swimming Laps,Lose,Cardio,45,,,Intermediate
+Dance Fitness,Lose,Cardio,40,,,Beginner
+Battle Ropes,Lose,Cardio,20,,,Advanced
+Boxing Workout,Lose,Cardio,30,,,Intermediate
+Power Walking,Lose,Cardio,35,,,Beginner
+Zumba,Lose,Cardio,45,,,Beginner
+Sprint Intervals,Lose,Cardio,25,,,Advanced
+Hiking,Lose,Cardio,60,,,Intermediate
+Shadow Boxing,Lose,Cardio,30,,,Beginner
+Push Ups,Gain,Strength,,3,15,Beginner
+Pull Ups,Gain,Strength,,3,10,Intermediate
+Bench Press,Gain,Strength,,4,10,Intermediate
+Deadlift,Gain,Strength,,4,8,Advanced
+Squats,Gain,Strength,,4,12,Intermediate
+Leg Press,Gain,Strength,,4,12,Intermediate
+Shoulder Press,Gain,Strength,,3,12,Intermediate
+Barbell Rows,Gain,Strength,,4,10,Advanced
+Lunges,Gain,Strength,,3,15,Beginner
+Bicep Curls,Gain,Strength,,3,12,Beginner
+Tricep Dips,Gain,Strength,,3,12,Beginner
+Lat Pulldown,Gain,Strength,,4,10,Intermediate
+Chest Fly,Gain,Strength,,3,12,Intermediate
+Romanian Deadlift,Gain,Strength,,4,8,Advanced
+Calf Raises,Gain,Strength,,4,15,Beginner
+Incline Bench Press,Gain,Strength,,4,10,Intermediate
+Hammer Curls,Gain,Strength,,3,12,Beginner
+Front Squats,Gain,Strength,,4,10,Advanced
+Cable Rows,Gain,Strength,,4,12,Intermediate
+Overhead Press,Gain,Strength,,4,10,Intermediate
+Yoga,Maintain,Flexibility,30,,,Beginner
+Plank,Maintain,Core,,3,60 sec,Beginner
+Bodyweight Squats,Maintain,Strength,,3,15,Beginner
+Swimming,Maintain,Cardio,45,,,Intermediate
+Stretching Routine,Maintain,Flexibility,20,,,Beginner
+Pilates,Maintain,Core,30,,,Intermediate
+Light Jogging,Maintain,Cardio,30,,,Beginner
+Walking,Maintain,Cardio,30,,,Beginner
+Bird Dog,Maintain,Core,,3,12,Beginner
+Side Plank,Maintain,Core,,3,45 sec,Intermediate
+Glute Bridge,Maintain,Strength,,3,15,Beginner
+Resistance Band Workout,Maintain,Strength,,3,15,Intermediate
+Mobility Drills,Maintain,Flexibility,20,,,Beginner
+Tai Chi,Maintain,Flexibility,30,,,Beginner
+Core Circuit,Maintain,Core,25,,,Intermediate
+Wall Sit,Maintain,Strength,,3,45 sec,Beginner
+Jumping Jacks,Maintain,Cardio,20,,,Beginner
+Russian Twists,Maintain,Core,,3,20,Intermediate
+Standing Stretch,Maintain,Flexibility,15,,,Beginner
+Balance Training,Maintain,Flexibility,20,,,Intermediate

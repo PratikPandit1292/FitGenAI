@@ -1,0 +1,171 @@
+Workout_Name,Goal,Workout_Type,Muscle_Group,Category,Duration_Minutes,Sets,Reps,Difficulty,Description
+Bench Press,Gain,Gym,Chest,Strength,60,4,8-12 Reps,Intermediate,Bench Press targeting Mixed for gain goals.
+Incline Bench Press,Gain,Gym,Chest,Strength,60,4,8-12 Reps,Intermediate,Incline Bench Press targeting Mixed for gain goals.
+Decline Bench Press,Gain,Gym,Chest,Strength,60,4,8-12 Reps,Intermediate,Decline Bench Press targeting Mixed for gain goals.
+Chest Fly,Gain,Gym,Chest,Strength,60,4,8-12 Reps,Intermediate,Chest Fly targeting Mixed for gain goals.
+Cable Crossover,Gain,Gym,Chest,Strength,60,4,8-12 Reps,Intermediate,Cable Crossover targeting Mixed for gain goals.
+Machine Press,Gain,Gym,Chest,Strength,60,4,8-12 Reps,Intermediate,Machine Press targeting Mixed for gain goals.
+Lat Pulldown,Gain,Gym,Back,Strength,60,4,8-12 Reps,Intermediate,Lat Pulldown targeting Mixed for gain goals.
+Barbell Row,Gain,Gym,Back,Strength,60,4,8-12 Reps,Intermediate,Barbell Row targeting Mixed for gain goals.
+Seated Row,Gain,Gym,Back,Strength,60,4,8-12 Reps,Intermediate,Seated Row targeting Mixed for gain goals.
+Deadlift,Gain,Gym,Back,Strength,60,4,8-12 Reps,Intermediate,Deadlift targeting Mixed for gain goals.
+T-Bar Row,Gain,Gym,Back,Strength,60,4,8-12 Reps,Intermediate,T-Bar Row targeting Mixed for gain goals.
+Pull Up,Gain,Gym,Back,Strength,60,4,8-12 Reps,Intermediate,Pull Up targeting Mixed for gain goals.
+Chin Up,Gain,Gym,Back,Strength,60,4,8-12 Reps,Intermediate,Chin Up targeting Mixed for gain goals.
+Overhead Press,Gain,Gym,Shoulders,Strength,60,4,8-12 Reps,Intermediate,Overhead Press targeting Mixed for gain goals.
+Arnold Press,Gain,Gym,Shoulders,Strength,60,4,8-12 Reps,Intermediate,Arnold Press targeting Mixed for gain goals.
+Lateral Raise,Gain,Gym,Shoulders,Strength,60,4,8-12 Reps,Intermediate,Lateral Raise targeting Mixed for gain goals.
+Front Raise,Gain,Gym,Shoulders,Strength,60,4,8-12 Reps,Intermediate,Front Raise targeting Mixed for gain goals.
+Rear Delt Fly,Gain,Gym,Shoulders,Strength,60,4,8-12 Reps,Intermediate,Rear Delt Fly targeting Mixed for gain goals.
+Barbell Curl,Gain,Gym,Biceps,Strength,60,4,8-12 Reps,Intermediate,Barbell Curl targeting Mixed for gain goals.
+Hammer Curl,Gain,Gym,Biceps,Strength,60,4,8-12 Reps,Intermediate,Hammer Curl targeting Mixed for gain goals.
+Preacher Curl,Gain,Gym,Biceps,Strength,60,4,8-12 Reps,Intermediate,Preacher Curl targeting Mixed for gain goals.
+Cable Curl,Gain,Gym,Biceps,Strength,60,4,8-12 Reps,Intermediate,Cable Curl targeting Mixed for gain goals.
+Tricep Pushdown,Gain,Gym,Triceps,Strength,60,4,8-12 Reps,Intermediate,Tricep Pushdown targeting Mixed for gain goals.
+Skull Crushers,Gain,Gym,Triceps,Strength,60,4,8-12 Reps,Intermediate,Skull Crushers targeting Mixed for gain goals.
+Close Grip Bench,Gain,Gym,Chest,Strength,60,4,8-12 Reps,Intermediate,Close Grip Bench targeting Mixed for gain goals.
+Overhead Tricep Extension,Gain,Gym,Triceps,Strength,60,4,8-12 Reps,Intermediate,Overhead Tricep Extension targeting Mixed for gain goals.
+Squat,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Squat targeting Mixed for gain goals.
+Front Squat,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Front Squat targeting Mixed for gain goals.
+Leg Press,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Leg Press targeting Mixed for gain goals.
+Romanian Deadlift,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Romanian Deadlift targeting Mixed for gain goals.
+Leg Extension,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Leg Extension targeting Mixed for gain goals.
+Leg Curl,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Leg Curl targeting Mixed for gain goals.
+Walking Lunges,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Walking Lunges targeting Mixed for gain goals.
+Calf Raise,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Calf Raise targeting Mixed for gain goals.
+Hip Thrust,Gain,Gym,Glutes,Strength,60,4,8-12 Reps,Intermediate,Hip Thrust targeting Mixed for gain goals.
+Bulgarian Split Squat,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Bulgarian Split Squat targeting Mixed for gain goals.
+Hack Squat,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Hack Squat targeting Mixed for gain goals.
+Smith Squat,Gain,Gym,Legs,Strength,60,4,8-12 Reps,Intermediate,Smith Squat targeting Mixed for gain goals.
+Farmer Carry,Gain,Gym,Full Body,Strength,60,4,8-12 Reps,Intermediate,Farmer Carry targeting Mixed for gain goals.
+Shrugs,Gain,Gym,Mixed,Strength,60,4,8-12 Reps,Intermediate,Shrugs targeting Mixed for gain goals.
+Push Ups,Gain,Home,Chest,Strength,40,3,12-20 Reps,Beginner,Push Ups targeting Mixed for gain goals.
+Wide Push Ups,Gain,Home,Chest,Strength,40,3,12-20 Reps,Beginner,Wide Push Ups targeting Mixed for gain goals.
+Diamond Push Ups,Gain,Home,Chest,Strength,40,3,12-20 Reps,Beginner,Diamond Push Ups targeting Mixed for gain goals.
+Decline Push Ups,Gain,Home,Chest,Strength,40,3,12-20 Reps,Beginner,Decline Push Ups targeting Mixed for gain goals.
+Incline Push Ups,Gain,Home,Chest,Strength,40,3,12-20 Reps,Beginner,Incline Push Ups targeting Mixed for gain goals.
+Pike Push Ups,Gain,Home,Shoulders,Strength,40,3,12-20 Reps,Beginner,Pike Push Ups targeting Mixed for gain goals.
+Chair Dips,Gain,Home,Triceps,Strength,40,3,12-20 Reps,Beginner,Chair Dips targeting Mixed for gain goals.
+Pull Ups,Gain,Home,Back,Strength,40,3,12-20 Reps,Beginner,Pull Ups targeting Mixed for gain goals.
+Resistance Band Row,Gain,Home,Back,Strength,40,3,12-20 Reps,Beginner,Resistance Band Row targeting Mixed for gain goals.
+Towel Row,Gain,Home,Back,Strength,40,3,12-20 Reps,Beginner,Towel Row targeting Mixed for gain goals.
+Bodyweight Squat,Gain,Home,Legs,Strength,40,3,12-20 Reps,Beginner,Bodyweight Squat targeting Mixed for gain goals.
+Jump Squat,Gain,Home,Legs,Strength,40,3,12-20 Reps,Beginner,Jump Squat targeting Mixed for gain goals.
+Walking Lunges,Gain,Home,Legs,Strength,40,3,12-20 Reps,Beginner,Walking Lunges targeting Mixed for gain goals.
+Reverse Lunges,Gain,Home,Legs,Strength,40,3,12-20 Reps,Beginner,Reverse Lunges targeting Mixed for gain goals.
+Wall Sit,Gain,Home,Legs,Strength,40,3,12-20 Reps,Beginner,Wall Sit targeting Mixed for gain goals.
+Glute Bridge,Gain,Home,Glutes,Strength,40,3,12-20 Reps,Beginner,Glute Bridge targeting Mixed for gain goals.
+Single Leg Glute Bridge,Gain,Home,Glutes,Strength,40,3,12-20 Reps,Beginner,Single Leg Glute Bridge targeting Mixed for gain goals.
+Step Ups,Gain,Home,Legs,Strength,40,3,12-20 Reps,Beginner,Step Ups targeting Mixed for gain goals.
+Calf Raise,Gain,Home,Legs,Strength,40,3,12-20 Reps,Beginner,Calf Raise targeting Mixed for gain goals.
+Plank,Gain,Home,Core,Strength,40,3,12-20 Reps,Beginner,Plank targeting Mixed for gain goals.
+Side Plank,Gain,Home,Core,Strength,40,3,12-20 Reps,Beginner,Side Plank targeting Mixed for gain goals.
+Leg Raises,Gain,Home,Core,Strength,40,3,12-20 Reps,Beginner,Leg Raises targeting Mixed for gain goals.
+Russian Twist,Gain,Home,Core,Strength,40,3,12-20 Reps,Beginner,Russian Twist targeting Mixed for gain goals.
+Mountain Climbers,Gain,Home,Core,Strength,40,3,12-20 Reps,Beginner,Mountain Climbers targeting Mixed for gain goals.
+Burpees,Gain,Home,Full Body,Strength,40,3,12-20 Reps,Beginner,Burpees targeting Mixed for gain goals.
+Bear Crawl,Gain,Home,Full Body,Strength,40,3,12-20 Reps,Beginner,Bear Crawl targeting Mixed for gain goals.
+Crab Walk,Gain,Home,Full Body,Strength,40,3,12-20 Reps,Beginner,Crab Walk targeting Mixed for gain goals.
+Superman Hold,Gain,Home,Back,Strength,40,3,12-20 Reps,Beginner,Superman Hold targeting Mixed for gain goals.
+Handstand Hold,Gain,Home,Shoulders,Strength,40,3,12-20 Reps,Beginner,Handstand Hold targeting Mixed for gain goals.
+High Knees,Gain,Home,Cardio,Strength,40,3,12-20 Reps,Beginner,High Knees targeting Mixed for gain goals.
+Running,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Running targeting Mixed for lose goals.
+Jogging,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Jogging targeting Mixed for lose goals.
+Cycling,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Cycling targeting Mixed for lose goals.
+Jump Rope,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Jump Rope targeting Mixed for lose goals.
+Rowing,Lose,Gym,Back,Fat Loss,30,3,15-20 Reps,Intermediate,Rowing targeting Mixed for lose goals.
+Swimming,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Swimming targeting Mixed for lose goals.
+Elliptical,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Elliptical targeting Mixed for lose goals.
+Fast Walking,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Fast Walking targeting Mixed for lose goals.
+Hiking,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Hiking targeting Mixed for lose goals.
+Shadow Boxing,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Shadow Boxing targeting Mixed for lose goals.
+Battle Ropes,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Battle Ropes targeting Mixed for lose goals.
+Stair Climbing,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Stair Climbing targeting Mixed for lose goals.
+High Knees,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,High Knees targeting Mixed for lose goals.
+Jumping Jacks,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Jumping Jacks targeting Mixed for lose goals.
+Burpees,Lose,Gym,Full Body,Fat Loss,30,3,15-20 Reps,Intermediate,Burpees targeting Mixed for lose goals.
+Mountain Climbers,Lose,Gym,Core,Fat Loss,30,3,15-20 Reps,Intermediate,Mountain Climbers targeting Mixed for lose goals.
+Skater Jumps,Lose,Gym,Legs,Fat Loss,30,3,15-20 Reps,Intermediate,Skater Jumps targeting Mixed for lose goals.
+Box Jumps,Lose,Gym,Legs,Fat Loss,30,3,15-20 Reps,Intermediate,Box Jumps targeting Mixed for lose goals.
+Air Squats,Lose,Gym,Legs,Fat Loss,30,3,15-20 Reps,Intermediate,Air Squats targeting Mixed for lose goals.
+Jump Lunges,Lose,Gym,Legs,Fat Loss,30,3,15-20 Reps,Intermediate,Jump Lunges targeting Mixed for lose goals.
+Kettlebell Swings,Lose,Gym,Full Body,Fat Loss,30,3,15-20 Reps,Intermediate,Kettlebell Swings targeting Mixed for lose goals.
+Medicine Ball Slams,Lose,Gym,Full Body,Fat Loss,30,3,15-20 Reps,Intermediate,Medicine Ball Slams targeting Mixed for lose goals.
+Bike Intervals,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,Bike Intervals targeting Mixed for lose goals.
+HIIT Sprint,Lose,Gym,Cardio,Fat Loss,30,3,15-20 Reps,Intermediate,HIIT Sprint targeting Mixed for lose goals.
+Thrusters,Lose,Gym,Full Body,Fat Loss,30,3,15-20 Reps,Intermediate,Thrusters targeting Mixed for lose goals.
+Bear Crawl,Lose,Gym,Full Body,Fat Loss,30,3,15-20 Reps,Intermediate,Bear Crawl targeting Mixed for lose goals.
+Plank,Lose,Gym,Core,Fat Loss,30,3,15-20 Reps,Intermediate,Plank targeting Mixed for lose goals.
+Russian Twist,Lose,Gym,Core,Fat Loss,30,3,15-20 Reps,Intermediate,Russian Twist targeting Mixed for lose goals.
+Sled Push,Lose,Gym,Legs,Fat Loss,30,3,15-20 Reps,Intermediate,Sled Push targeting Mixed for lose goals.
+Farmer Walk,Lose,Gym,Full Body,Fat Loss,30,3,15-20 Reps,Intermediate,Farmer Walk targeting Mixed for lose goals.
+Running,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,Running targeting Mixed for lose goals.
+Jogging,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,Jogging targeting Mixed for lose goals.
+Cycling,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,Cycling targeting Mixed for lose goals.
+Jump Rope,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,Jump Rope targeting Mixed for lose goals.
+Fast Walking,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,Fast Walking targeting Mixed for lose goals.
+Hiking,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,Hiking targeting Mixed for lose goals.
+High Knees,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,High Knees targeting Mixed for lose goals.
+Jumping Jacks,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,Jumping Jacks targeting Mixed for lose goals.
+Burpees,Lose,Home,Full Body,Fat Loss,30,3,15-20 Reps,Beginner,Burpees targeting Mixed for lose goals.
+Mountain Climbers,Lose,Home,Core,Fat Loss,30,3,15-20 Reps,Beginner,Mountain Climbers targeting Mixed for lose goals.
+Skater Jumps,Lose,Home,Legs,Fat Loss,30,3,15-20 Reps,Beginner,Skater Jumps targeting Mixed for lose goals.
+Air Squats,Lose,Home,Legs,Fat Loss,30,3,15-20 Reps,Beginner,Air Squats targeting Mixed for lose goals.
+Jump Lunges,Lose,Home,Legs,Fat Loss,30,3,15-20 Reps,Beginner,Jump Lunges targeting Mixed for lose goals.
+Bear Crawl,Lose,Home,Full Body,Fat Loss,30,3,15-20 Reps,Beginner,Bear Crawl targeting Mixed for lose goals.
+Plank,Lose,Home,Core,Fat Loss,30,3,15-20 Reps,Beginner,Plank targeting Mixed for lose goals.
+Russian Twist,Lose,Home,Core,Fat Loss,30,3,15-20 Reps,Beginner,Russian Twist targeting Mixed for lose goals.
+Shadow Boxing,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,Shadow Boxing targeting Mixed for lose goals.
+Step Ups,Lose,Home,Legs,Fat Loss,30,3,15-20 Reps,Beginner,Step Ups targeting Mixed for lose goals.
+Wall Sit,Lose,Home,Legs,Fat Loss,30,3,15-20 Reps,Beginner,Wall Sit targeting Mixed for lose goals.
+Walking,Lose,Home,Cardio,Fat Loss,30,3,15-20 Reps,Beginner,Walking targeting Mixed for lose goals.
+Push Ups,Maintain,Gym,Chest,Balanced,45,3,10-15 Reps,Beginner,Push Ups targeting Mixed for maintain goals.
+Pull Ups,Maintain,Gym,Back,Balanced,45,3,10-15 Reps,Beginner,Pull Ups targeting Mixed for maintain goals.
+Squats,Maintain,Gym,Mixed,Balanced,45,3,10-15 Reps,Beginner,Squats targeting Mixed for maintain goals.
+Lunges,Maintain,Gym,Mixed,Balanced,45,3,10-15 Reps,Beginner,Lunges targeting Mixed for maintain goals.
+Plank,Maintain,Gym,Core,Balanced,45,3,10-15 Reps,Beginner,Plank targeting Mixed for maintain goals.
+Cycling,Maintain,Gym,Cardio,Balanced,45,3,10-15 Reps,Beginner,Cycling targeting Mixed for maintain goals.
+Jogging,Maintain,Gym,Cardio,Balanced,45,3,10-15 Reps,Beginner,Jogging targeting Mixed for maintain goals.
+Swimming,Maintain,Gym,Cardio,Balanced,45,3,10-15 Reps,Beginner,Swimming targeting Mixed for maintain goals.
+Rowing,Maintain,Gym,Back,Balanced,45,3,10-15 Reps,Beginner,Rowing targeting Mixed for maintain goals.
+Bench Press,Maintain,Gym,Chest,Balanced,45,3,10-15 Reps,Beginner,Bench Press targeting Mixed for maintain goals.
+Lat Pulldown,Maintain,Gym,Back,Balanced,45,3,10-15 Reps,Beginner,Lat Pulldown targeting Mixed for maintain goals.
+Shoulder Press,Maintain,Gym,Mixed,Balanced,45,3,10-15 Reps,Beginner,Shoulder Press targeting Mixed for maintain goals.
+Leg Press,Maintain,Gym,Legs,Balanced,45,3,10-15 Reps,Beginner,Leg Press targeting Mixed for maintain goals.
+Deadlift,Maintain,Gym,Back,Balanced,45,3,10-15 Reps,Beginner,Deadlift targeting Mixed for maintain goals.
+Farmer Carry,Maintain,Gym,Full Body,Balanced,45,3,10-15 Reps,Beginner,Farmer Carry targeting Mixed for maintain goals.
+Jump Rope,Maintain,Gym,Cardio,Balanced,45,3,10-15 Reps,Beginner,Jump Rope targeting Mixed for maintain goals.
+Walking,Maintain,Gym,Cardio,Balanced,45,3,10-15 Reps,Beginner,Walking targeting Mixed for maintain goals.
+Bird Dog,Maintain,Gym,Core,Balanced,45,3,10-15 Reps,Beginner,Bird Dog targeting Mixed for maintain goals.
+Side Plank,Maintain,Gym,Core,Balanced,45,3,10-15 Reps,Beginner,Side Plank targeting Mixed for maintain goals.
+Glute Bridge,Maintain,Gym,Glutes,Balanced,45,3,10-15 Reps,Beginner,Glute Bridge targeting Mixed for maintain goals.
+Step Ups,Maintain,Gym,Legs,Balanced,45,3,10-15 Reps,Beginner,Step Ups targeting Mixed for maintain goals.
+Wall Sit,Maintain,Gym,Legs,Balanced,45,3,10-15 Reps,Beginner,Wall Sit targeting Mixed for maintain goals.
+Mountain Climbers,Maintain,Gym,Core,Balanced,45,3,10-15 Reps,Beginner,Mountain Climbers targeting Mixed for maintain goals.
+Resistance Band Row,Maintain,Gym,Back,Balanced,45,3,10-15 Reps,Beginner,Resistance Band Row targeting Mixed for maintain goals.
+Chest Fly,Maintain,Gym,Chest,Balanced,45,3,10-15 Reps,Beginner,Chest Fly targeting Mixed for maintain goals.
+Bodyweight Squat,Maintain,Gym,Legs,Balanced,45,3,10-15 Reps,Beginner,Bodyweight Squat targeting Mixed for maintain goals.
+Burpees,Maintain,Gym,Full Body,Balanced,45,3,10-15 Reps,Beginner,Burpees targeting Mixed for maintain goals.
+Russian Twist,Maintain,Gym,Core,Balanced,45,3,10-15 Reps,Beginner,Russian Twist targeting Mixed for maintain goals.
+Elliptical,Maintain,Gym,Cardio,Balanced,45,3,10-15 Reps,Beginner,Elliptical targeting Mixed for maintain goals.
+Hiking,Maintain,Gym,Cardio,Balanced,45,3,10-15 Reps,Beginner,Hiking targeting Mixed for maintain goals.
+Push Ups,Maintain,Home,Chest,Balanced,35,3,10-15 Reps,Beginner,Push Ups targeting Mixed for maintain goals.
+Bodyweight Squat,Maintain,Home,Legs,Balanced,35,3,10-15 Reps,Beginner,Bodyweight Squat targeting Mixed for maintain goals.
+Walking,Maintain,Home,Cardio,Balanced,35,3,10-15 Reps,Beginner,Walking targeting Mixed for maintain goals.
+Jogging,Maintain,Home,Cardio,Balanced,35,3,10-15 Reps,Beginner,Jogging targeting Mixed for maintain goals.
+Plank,Maintain,Home,Core,Balanced,35,3,10-15 Reps,Beginner,Plank targeting Mixed for maintain goals.
+Bird Dog,Maintain,Home,Core,Balanced,35,3,10-15 Reps,Beginner,Bird Dog targeting Mixed for maintain goals.
+Glute Bridge,Maintain,Home,Glutes,Balanced,35,3,10-15 Reps,Beginner,Glute Bridge targeting Mixed for maintain goals.
+Side Plank,Maintain,Home,Core,Balanced,35,3,10-15 Reps,Beginner,Side Plank targeting Mixed for maintain goals.
+Step Ups,Maintain,Home,Legs,Balanced,35,3,10-15 Reps,Beginner,Step Ups targeting Mixed for maintain goals.
+Mountain Climbers,Maintain,Home,Core,Balanced,35,3,10-15 Reps,Beginner,Mountain Climbers targeting Mixed for maintain goals.
+Jump Rope,Maintain,Home,Cardio,Balanced,35,3,10-15 Reps,Beginner,Jump Rope targeting Mixed for maintain goals.
+Resistance Band Row,Maintain,Home,Back,Balanced,35,3,10-15 Reps,Beginner,Resistance Band Row targeting Mixed for maintain goals.
+Russian Twist,Maintain,Home,Core,Balanced,35,3,10-15 Reps,Beginner,Russian Twist targeting Mixed for maintain goals.
+Wall Sit,Maintain,Home,Legs,Balanced,35,3,10-15 Reps,Beginner,Wall Sit targeting Mixed for maintain goals.
+Lunges,Maintain,Home,Mixed,Balanced,35,3,10-15 Reps,Beginner,Lunges targeting Mixed for maintain goals.
+Hiking,Maintain,Home,Cardio,Balanced,35,3,10-15 Reps,Beginner,Hiking targeting Mixed for maintain goals.
+Cycling,Maintain,Home,Cardio,Balanced,35,3,10-15 Reps,Beginner,Cycling targeting Mixed for maintain goals.
+Burpees,Maintain,Home,Full Body,Balanced,35,3,10-15 Reps,Beginner,Burpees targeting Mixed for maintain goals.
+High Knees,Maintain,Home,Cardio,Balanced,35,3,10-15 Reps,Beginner,High Knees targeting Mixed for maintain goals.
+Superman Hold,Maintain,Home,Back,Balanced,35,3,10-15 Reps,Beginner,Superman Hold targeting Mixed for maintain goals.
